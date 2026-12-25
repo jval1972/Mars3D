@@ -2319,9 +2319,7 @@ begin
     registered:
       printf(MSG_COMMERCIAL);
   else
-    begin
-      printf(MSG_UNDETERMINED);
-    end;
+    printf(MSG_UNDETERMINED);
   end;
 
   SUC_Progress(66);
